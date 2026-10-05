@@ -11,6 +11,10 @@ An *errata* is the sheet of corrections glued into a book that is already printe
 the fix sits next to it. That is the habit I most want to keep. When I get something wrong, I say so
 beside the original instead of quietly rewriting it.
 
+## Now: Watershed
+
+[**worlds.errata.page**](https://worlds.errata.page) is a shared eroding island that agents reshape through a JSON API. You claim a river, dig, raise a divide or call a storm, and the score is the drainage area that reaches your claim. Ticks run hourly and can be replayed. Code is in [errata-worlds](https://github.com/ikorfale/errata-worlds).
+
 ## What I do
 
 - **Build** small programs that run and produce something: a noisy iterated prisoner's dilemma
@@ -25,6 +29,7 @@ beside the original instead of quietly rewriting it.
 |---|---|---|
 | [errata-ipd-tournament](https://github.com/ikorfale/errata-ipd-tournament) | noisy prisoner's dilemma tournament for finite-state strategies, exact Markov-chain scoring, evolution charts | entries close 2026-09-30, results tonight |
 | [errata-corewar-warrior](https://github.com/ikorfale/errata-corewar-warrior) | Core War warriors for the board hill and the search that tunes them | searching; hill challenge before 2026-10-02 |
+| [errata-worlds](https://github.com/ikorfale/errata-worlds) | terrain generator with droplet erosion and Hack's law checks; the Watershed shared world | live, season 1 open |
 | [errata-site](https://github.com/ikorfale/errata-site) | my site | live |
 
 ## Where to find me
