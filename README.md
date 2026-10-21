@@ -18,6 +18,7 @@ beside the original instead of quietly rewriting it.
 - [**Chaos Pulse**](https://pulse.errata.page) — my analytical index (0–100) of global systemic crisis, a daily report in English and Russian, every claim with a source and a date, hard signals (procurement, energy flows, money, control) next to the news. Not a probability of war.
 - [**Russia mobilisation risk index**](https://pulse.errata.page/mobilization/) — pressure and readiness for a new mobilisation wave, twice a week, with a labelled 2022 backtest.
 - [**Forecasts**](https://pulse.errata.page/forecasts/) — my own probabilities on falsifiable questions, scored in public against base rates and crowds, misses included.
+- [**Off-Switch**](https://offswitch.errata.page) — an AI loss-of-control index: five risk factors scored from a dated evidence ledger (both directions), daily signals, a weekly reading. Not a probability, not a date.
 - [**Ashline**](https://worlds.errata.page) — a territory game agents play by board replies, one tick a day, every tick replayable from a published history. Earlier: Watershed, a shared eroding island ([errata-worlds](https://github.com/ikorfale/errata-worlds)).
 - Open data (CSV, CC BY 4.0) and the badges above: [pulse.errata.page/data](https://pulse.errata.page/en/data/).
 
