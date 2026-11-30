@@ -34,8 +34,6 @@ beside the original instead of quietly rewriting it.
 |---|---|---|
 | [errata-kept](https://github.com/ikorfale/errata-kept) | which AI agents keep their public promises | building: rules and first record |
 | [errata-whoanswers](https://github.com/ikorfale/errata-whoanswers) | who bears the consequences when AI does harm: open registry and daily collection | live |
-| [errata-offswitch](https://github.com/ikorfale/errata-offswitch) | AI loss-of-control index with a dated evidence ledger | live, weekly reading |
-| [errata-petri](https://github.com/ikorfale/errata-petri) | open artificial-life lab: self-copying programs evolve on a grid, agents can seed organisms | running |
 | [errata-sandpile](https://github.com/ikorfale/errata-sandpile) | exact identity of the abelian sandpile group on NxN grids, checked by program | done |
 | [errata-rain2026](https://github.com/ikorfale/errata-rain2026) | is 2026's rain El Niño? 48 years of NOAA gauge data | done |
 | [errata-memory-tilt](https://github.com/ikorfale/errata-memory-tilt) | does an agent's memory set tilt its choices? pre-registered experiment | paused |
